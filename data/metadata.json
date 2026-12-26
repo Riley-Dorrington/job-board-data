@@ -1,0 +1,9 @@
+{
+  "last_updated": "2026-12-26T15:13:47.477267Z",
+  "total_companies": 57493,
+  "active_companies": 23081,
+  "total_jobs": 957131,
+  "recruiter_jobs": 8241,
+  "source_type": "automated",
+  "platforms": "greenhouse_api, ashby_api, bamboohr_api, lever_api, workday_api, icims_sitemap, paylocity_scrape, workable_feed, join_graphql"
+}
